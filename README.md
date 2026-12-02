@@ -54,6 +54,9 @@ rainy,75.0,80.0,false,yes
 
 ### OUTPUT:
 
+<img width="1236" height="735" alt="image" src="https://github.com/user-attachments/assets/2fa19864-2f6b-4be7-ab6e-40382650ec4a" />
+
+<img width="1227" height="727" alt="image" src="https://github.com/user-attachments/assets/4c038d3f-8f50-466b-9f68-dd1d734983d9" />
 
 
 ### PREPROCESSING
@@ -76,6 +79,9 @@ rainy,75.0,80.0,false,yes
 
 ### OUTPUT:
 
+<img width="1192" height="701" alt="image" src="https://github.com/user-attachments/assets/ee69e23a-1646-466e-8cfe-c0c72cbce146" />
+
+
 ### 2) Remove -> Pre-Processing Technique:
 
 1) Start -> Programs -> Weka-3-4 -> Weka-3-4
@@ -92,6 +98,11 @@ rainy,75.0,80.0,false,yes
 
 ### OUTPUT:
 
+<img width="1215" height="677" alt="image" src="https://github.com/user-attachments/assets/e294912a-e3bc-4a8b-89ce-c1646c9119ea" />
+
+<img width="1192" height="701" alt="image" src="https://github.com/user-attachments/assets/d96946a2-ae9b-482c-a9b4-e84ecbb79fd3" />
+
+
 ### Normalize -> Pre-Processing Technique:
 
 1) Start -> Programs -> Weka-3-4 -> Weka-3-4
@@ -107,5 +118,9 @@ rainy,75.0,80.0,false,yes
 11) Click on the Edit button, it shows a new Weather Table with normalized values on Weka.
 
 ### OUTPUT:
+
+<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/62237b4a-f18a-4792-8571-c77e89e97fa8" />
+
+
 ### RESULT: 
   Thus the program for generating employee and weather datasets has been developed, and preprocessing has been accomplished successfully.
